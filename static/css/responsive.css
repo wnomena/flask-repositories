@@ -1,0 +1,94 @@
+/* pour du telephone  */
+@media only screen and (max-width : 800px) {
+    #home .contain-all {
+    background-color: transparent;
+    height: 100vh;
+    }
+    #home .contain-all .for-centering-all-element .container_for_langage_logo {
+        height: 60%;
+    }
+    #experiencies {
+        height: 100vh;
+    }
+    #experiencies .contain-all {
+        height: fit-content;
+    }
+    #experiencies .col-12 .col-xl-6:nth-child(1) .col-xl-10:nth-child(1) {
+    outline: none;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px transparent;
+    background-color: white;
+    height: fit-content;
+    }
+    #experiencies .contain-all .col-xl-6 .col-xl-10 .col-12 .col-12 {
+        height: 25vh;
+    }
+
+    #technologies .contain-all .col-12 #cli {
+        height: 75%;
+        font-size: 10px;
+        /* outline: none;
+        overflow-y: scroll; */
+    }
+    #technologies .contain-all .d-xl-flex .col-xl-6:nth-child(1) {
+        background-image: url("");
+    }
+    #technologies .contain-all .d-xl-flex .col-xl-6:nth-child(1) img {
+        height: 30px;
+        /* border: 1px solid; */
+    }
+    #about .col-12 .col-xl-8 {
+        height: 80%;
+    }
+    #about .col-12 .col-xl-8 .col-xl-5 {
+        height: 60%;
+        transition: ease-in-out 1s ;
+    }
+    #about .col-12 .col-xl-8 .col-xl-7 {
+        height: 35%;
+        overflow: hidden;
+        transition: ease-in-out 1s;
+    }
+    /* important for all animation in about section */
+    .special_image_about {
+        height: 20% !important;
+        width: 50% !important;
+        transition: all 0.2s;
+    }
+    .translating_and_ajust_height {
+        transform: translateY(50%);
+        height: auto !important;
+        transition: all 0.2s;
+    }
+    /* end */
+    .toggle_bg_responsive {
+        transition: 0.2s !important;
+        background: linear-gradient(180deg, transparent, rgba(31, 176, 176, 0.5), aqua);
+        font-size: 15px;
+    }
+    .hover_to_translate_and_show_toggle_bg_responsive:hover > .toggle_bg_responsive {
+        /* display: block !important; */
+        transform: translateY(-100%) !important;
+        transition: 0.2s !important;
+    }
+    .hover_to_translate_and_show_toggle_bg_responsive:nth-child(3):hover > .toggle_bg_responsive {
+            color: lavender;
+            transition: 0.2s !important;
+        }
+    label {
+        font-size: 13px;
+    }
+      #about .col-12 .col-xl-8 .col-xl-7 .for_vertical_scroll .div_container_to_send_some_information_to_me .list_of_input .form .mail_and_name_container label {
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: #aaa;
+  pointer-events: none;
+  transition: 0.2s ease;
+  z-index: -1;
+  transform: translateY(-115%);
+}
+.height_interactive {
+    height: max-content;
+}
+}
