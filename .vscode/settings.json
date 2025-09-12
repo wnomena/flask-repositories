@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./connexion_and_models/models"
+    ]
+}

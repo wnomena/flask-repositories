@@ -1,1 +1,0 @@
-#Here all models and database connexion will be established
